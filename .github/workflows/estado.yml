@@ -1,0 +1,31 @@
+name: Atualiza o que está no ar
+
+# Duas vezes por dia confere na Play quais apps estão publicados e atualiza o catalogo.json.
+# Também pode ser rodado à mão: aba Actions > "Atualiza o que está no ar" > Run workflow.
+on:
+  schedule:
+    - cron: '0 9,21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  estado:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Conferir a Play
+        run: python tools/atualiza_estado.py
+      - name: Gravar se mudou
+        run: |
+          if [ -n "$(git status --porcelain catalogo.json tools/contagem.json)" ]; then
+            git config user.name "dclabs-catalogo[bot]"
+            git config user.email "dc.labs.app@gmail.com"
+            git add catalogo.json tools/contagem.json
+            git commit -m "catalogo: estado dos apps atualizado automaticamente"
+            git push
+          fi
