@@ -3,11 +3,11 @@
   "vitrine_ativa": true,
   "mostrar_em_teste": false,
   "apps": [
-    {"id": "bomdia", "nome": "Bom Dia", "frase": "Imagens de bom dia para o WhatsApp", "pacote": "app.bomdia", "estado": "no_ar", "auto": true, "cor": "#B86E00", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/bomdia.png"},
-    {"id": "hojecomdeus", "nome": "Hoje com Deus", "frase": "Versículo do dia, oração e Bíblia sem internet", "pacote": "app.hojecomdeus", "estado": "no_ar", "auto": true, "cor": "#1E5AAA", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/hojecomdeus.png"},
-    {"id": "batida", "nome": "Batida", "frase": "Ponto de trabalho simples e sem cadastro", "pacote": "app.batida", "estado": "no_ar", "auto": true, "cor": "#1F7A5C", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/batida.png"},
-    {"id": "quizbiblico", "nome": "Quiz Bíblico", "frase": "Perguntas da Bíblia com letra grande", "pacote": "app.dclabs.quizbiblico", "estado": "teste", "auto": true, "cor": "#2A5AC8", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/quizbiblico.png"},
-    {"id": "cacapalavras", "nome": "Caça-Palavras", "frase": "Caça-palavras com letra grande", "pacote": "app.cacapalavras", "estado": "teste", "auto": true, "cor": "#237A3C", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/cacapalavras.png"},
-    {"id": "forca", "nome": "Jogo da Forca", "frase": "Forca com letra grande e dicas", "pacote": "app.forca", "estado": "teste", "auto": true, "cor": "#7440B4", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/forca.png"}
+    {"id": "bomdia", "nome": "Bom Dia", "frase": "Bom dia pronto pro WhatsApp", "pacote": "app.bomdia", "estado": "no_ar", "auto": true, "cor": "#B86E00", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/bomdia.png"},
+    {"id": "hojecomdeus", "nome": "Hoje com Deus", "frase": "Palavra de Deus todo dia", "pacote": "app.hojecomdeus", "estado": "no_ar", "auto": true, "cor": "#1E5AAA", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/hojecomdeus.png"},
+    {"id": "batida", "nome": "Batida", "frase": "Ponto sem complicação", "pacote": "app.batida", "estado": "no_ar", "auto": true, "cor": "#1F7A5C", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/batida.png"},
+    {"id": "quizbiblico", "nome": "Quiz Bíblico", "frase": "Teste o que sabe da Bíblia", "pacote": "app.dclabs.quizbiblico", "estado": "teste", "auto": true, "cor": "#2A5AC8", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/quizbiblico.png"},
+    {"id": "cacapalavras", "nome": "Caça-Palavras", "frase": "Passatempo de letra grande", "pacote": "app.cacapalavras", "estado": "teste", "auto": true, "cor": "#237A3C", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/cacapalavras.png"},
+    {"id": "forca", "nome": "Jogo da Forca", "frase": "Adivinhe com dicas", "pacote": "app.forca", "estado": "teste", "auto": true, "cor": "#7440B4", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/forca.png"}
   ]
 }
