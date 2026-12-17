@@ -1,26 +1,26 @@
 {
   "batida": {
     "fora": 0,
-    "no_ar": 4
+    "no_ar": 5
   },
   "bomdia": {
     "fora": 0,
-    "no_ar": 4
+    "no_ar": 5
   },
   "cacapalavras": {
-    "fora": 4,
+    "fora": 5,
     "no_ar": 0
   },
   "forca": {
-    "fora": 4,
+    "fora": 5,
     "no_ar": 0
   },
   "hojecomdeus": {
     "fora": 0,
-    "no_ar": 4
+    "no_ar": 5
   },
   "quizbiblico": {
-    "fora": 4,
+    "fora": 5,
     "no_ar": 0
   }
 }
