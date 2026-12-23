@@ -1,50 +1,50 @@
 {
   "batida": {
     "fora": 0,
-    "no_ar": 16
+    "no_ar": 17
   },
   "bomdia": {
     "fora": 0,
-    "no_ar": 16
+    "no_ar": 17
   },
   "cacapalavras": {
-    "fora": 16,
+    "fora": 17,
     "no_ar": 0
   },
   "charadas": {
-    "fora": 1,
+    "fora": 2,
     "no_ar": 0
   },
   "forca": {
-    "fora": 16,
+    "fora": 17,
     "no_ar": 0
   },
   "hojecomdeus": {
     "fora": 0,
-    "no_ar": 16
+    "no_ar": 17
   },
   "jogosdefesta": {
-    "fora": 1,
+    "fora": 2,
     "no_ar": 0
   },
   "quizbiblico": {
-    "fora": 16,
+    "fora": 17,
     "no_ar": 0
   },
   "quizgeral": {
-    "fora": 7,
+    "fora": 8,
     "no_ar": 0
   },
   "simuladocnh": {
-    "fora": 1,
+    "fora": 2,
     "no_ar": 0
   },
   "tabuleiro": {
-    "fora": 1,
+    "fora": 2,
     "no_ar": 0
   },
   "truco": {
-    "fora": 1,
+    "fora": 2,
     "no_ar": 0
   }
 }
