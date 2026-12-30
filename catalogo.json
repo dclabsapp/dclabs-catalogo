@@ -1,5 +1,5 @@
 {
-  "versao": 1,
+  "versao": 2,
   "vitrine_ativa": true,
   "mostrar_em_teste": false,
   "apps": [
@@ -8,7 +8,7 @@
     {"id": "batida", "nome": "Batida", "frase": "Ponto sem complicação", "frase_en": "Time clock made simple", "pacote": "app.batida", "estado": "no_ar", "auto": true, "cor": "#1F7A5C", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/batida.png"},
     {"id": "quizbiblico", "nome": "Quiz Bíblico", "frase": "Teste o que sabe da Bíblia", "nome_en": "Bible Quiz", "frase_en": "Test what you know about the Bible", "pacote": "app.dclabs.quizbiblico", "estado": "teste", "auto": true, "cor": "#2A5AC8", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/quizbiblico.png"},
     {"id": "cacapalavras", "nome": "Caça-Palavras", "frase": "Passatempo de letra grande", "nome_en": "Word Search", "frase_en": "A large-letter pastime", "pacote": "app.cacapalavras", "estado": "teste", "auto": true, "cor": "#237A3C", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/cacapalavras.png"},
-    {"id": "forca", "nome": "Jogo da Forca", "frase": "Adivinhe com dicas", "nome_en": "Hangman", "frase_en": "Guess with hints", "pacote": "app.forca", "estado": "teste", "auto": true, "cor": "#7440B4", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/forca.png"},
+    {"id": "forca", "nome": "Jogo da Forca", "frase": "Adivinhe com dicas", "nome_en": "Hangman", "frase_en": "Guess with hints", "pacote": "app.forca", "estado": "no_ar", "auto": true, "cor": "#7440B4", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/forca.png"},
     {"id": "quizgeral", "nome": "Quiz Geral", "frase": "Perguntas de todos os assuntos", "nome_en": "General Quiz", "frase_en": "Questions on every subject", "pacote": "app.dclabs.quizgeral", "estado": "teste", "auto": true, "cor": "#176A73", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/quizgeral.png"},
     {"id": "simuladocnh", "nome": "Simulado CNH", "frase": "Treine a prova teórica da CNH", "nome_en": "Driving Test Practice", "frase_en": "Practice the Brazilian driving theory test", "pacote": "app.dclabs.simuladocnh", "estado": "teste", "auto": true, "cor": "#0D47A1", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/simuladocnh.png"},
     {"id": "truco", "nome": "Truco", "frase": "Marcador e placar de truco", "nome_en": "Truco Scoreboard", "frase_en": "Truco score keeper", "pacote": "app.dclabs.truco", "estado": "teste", "auto": true, "cor": "#1E6944", "icone": "https://raw.githubusercontent.com/dclabsapp/dclabs-catalogo/main/icones/truco.png"},
